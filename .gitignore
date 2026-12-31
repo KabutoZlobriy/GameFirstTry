@@ -1,0 +1,9 @@
+node_modules/
+.idea/
+photos/*
+!photos/.keep
+*.xlsx
+!example.xlsx
+!themes.xlsx
+!quiz-v2.xlsx
+music-*.dat
